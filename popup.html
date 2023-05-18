@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; width: 300px; padding: 15px; margin: 0; background: #fff;}
+    h3 { margin-top: 0; color: #8e24aa; margin-bottom: 10px; }
+    input[type="password"] { width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 10px; font-family: inherit;}
+    button { width: 100%; padding: 10px; background: #8e24aa; color: white; border: none; cursor: pointer; border-radius: 4px; font-weight: bold; margin-bottom: 10px; }
+    button:hover { background: #7b1fa2; }
+    .status { font-size: 12px; color: green; display: none; text-align: center; margin-bottom: 10px;}
+    p { font-size: 13px; color: #555; }
+  </style>
+</head>
+<body>
+  <h3>✨ Ultimate AI Assistant</h3>
+  <p>Press <strong>Ctrl+Space</strong> on any page to open the command palette.</p>
+  
+  <input type="password" id="apiKey" placeholder="OpenAI API Key (sk-...)" />
+  <button id="saveBtn">Save API Key</button>
+  <div id="saveStatus" class="status">Saved!</div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
